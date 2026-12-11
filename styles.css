@@ -443,8 +443,4 @@ t grow
 /* MEDIA QUERIES (small screens) */
 @media (max-width: 799px) {
 
-  .minimize-button {
-    display: none;
-  }
-
 }
